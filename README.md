@@ -4,12 +4,12 @@
 
 <h1 align="center">Repping.ai</h1>
 
-<p align="center"><b>One Stop Solution for Creators: Link in Bio, social media scheduling, Auto DMs, analytics and AI tools — now from your AI agent.</b></p>
+<p align="center"><b>One stop solution for creators: AI video and images, scheduling to 20 platforms, Auto DMs, analytics and Link in Bio — now from your AI agent.</b></p>
 
 <p align="center">
   <a href="https://www.repping.ai">Website</a> ·
   <a href="https://www.repping.ai/mcp">MCP docs</a> ·
-  <a href="https://learn.repping.ai">Learn</a> ·
+  <a href="https://www.repping.ai/blog">Blog</a> ·
   <a href="https://www.repping.ai/pricing">Pricing</a> ·
   <a href="mailto:support@repping.ai">Support</a>
 </p>
@@ -20,7 +20,7 @@
 
 | Repository | What it does |
 | --- | --- |
-| [**social-media-scheduler-skill**](https://github.com/reppingai/social-media-scheduler-skill) | AI agent skill + MCP to schedule, cross-post and analyze posts on 20+ platforms from Claude Code, Codex, Cursor, Gemini CLI and ChatGPT. |
+| [**social-media-scheduler-skill**](https://github.com/reppingai/social-media-scheduler-skill) | AI agent skill + MCP to schedule, cross-post and analyze posts on 20 platforms from Claude Code, Codex, Cursor, Gemini CLI and ChatGPT. |
 | [**repping-mcp**](https://github.com/reppingai/repping-mcp) | Official Repping MCP server setup, Claude Code plugin and creator content workflow skill. |
 | [**awesome-remote-mcp-servers**](https://github.com/reppingai/awesome-remote-mcp-servers) | A curated list of remote MCP servers. |
 
